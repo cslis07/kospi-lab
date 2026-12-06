@@ -2,21 +2,21 @@
  "version": 1,
  "registeredAt": "2026-11-04",
  "startUtc": "2026-11-05T00:00:00Z",
- "updatedAt": "2026-12-06T07:52:20.470Z",
+ "updatedAt": "2026-12-06T18:01:19.065Z",
  "symbol": "ETHUSDT",
  "exchange": "bitget",
  "revisions": [],
  "status": "ok",
  "statusNote": null,
  "now": {
-  "barUtc": "2026-12-06T06:00:00Z",
-  "close": 1390.36,
+  "barUtc": "2026-12-06T17:00:00Z",
+  "close": 1439.77,
   "sma25": 1715.0523999999998,
-  "deviation": -0.18932,
+  "deviation": -0.16051,
   "q10": -0.15486,
   "oversoldRecent": true
  },
- "dataThroughUtc": "2026-12-06T07:00:00Z",
+ "dataThroughUtc": "2026-12-06T18:00:00Z",
  "candidates": [
   {
    "id": "A",
@@ -137,7 +137,17 @@
      "firstSeenAt": "2026-12-05T18:13:25.723Z"
     }
    ],
-   "open": null,
+   "open": {
+    "signalT": "2026-12-06T12:00:00Z",
+    "entryT": "2026-12-06T13:00:00Z",
+    "entry": 1434.84,
+    "stop": 1339.92,
+    "target": 1605.68,
+    "qty": 0.052474,
+    "lastClose": 1439.77,
+    "unrealizedR": 0.052,
+    "expiresT": "2026-12-09T13:00:00Z"
+   },
    "pending": null,
    "summary": {
     "trades": 7,
@@ -166,12 +176,12 @@
     "cappedTrades": 0,
     "skipped": {
      "wideStop": 0,
-     "busy": 42,
-     "cooldown": 25,
+     "busy": 43,
+     "cooldown": 27,
      "noAtr": 0,
      "noBar": 0
     },
-    "signalsInWindow": 74,
+    "signalsInWindow": 78,
     "sufficient": false
    },
    "progress": "7/30",
@@ -184,10 +194,10 @@
     ],
     [
      "2026-12",
-     0.371
+     0.402
     ]
    ],
-   "equity": 996.0891
+   "equity": 996.3985
   },
   {
    "id": "B",
@@ -324,7 +334,17 @@
      "firstSeenAt": "2026-12-05T18:13:25.723Z"
     }
    ],
-   "open": null,
+   "open": {
+    "signalT": "2026-12-06T12:00:00Z",
+    "entryT": "2026-12-06T13:00:00Z",
+    "entry": 1434.84,
+    "stop": 1339.92,
+    "target": 1529.75,
+    "qty": 0.052312,
+    "lastClose": 1439.77,
+    "unrealizedR": 0.052,
+    "expiresT": "2026-12-09T13:00:00Z"
+   },
    "pending": null,
    "summary": {
     "trades": 8,
@@ -353,12 +373,12 @@
     "cappedTrades": 0,
     "skipped": {
      "wideStop": 0,
-     "busy": 36,
-     "cooldown": 30,
+     "busy": 37,
+     "cooldown": 32,
      "noAtr": 0,
      "noBar": 0
     },
-    "signalsInWindow": 74,
+    "signalsInWindow": 78,
     "sufficient": false
    },
    "progress": "8/30",
@@ -371,10 +391,10 @@
     ],
     [
      "2026-12",
-     -0.027
+     0.004
     ]
    ],
-   "equity": 993.0054
+   "equity": 993.3138
   }
  ]
 }
