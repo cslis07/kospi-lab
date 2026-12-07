@@ -2,21 +2,21 @@
  "version": 1,
  "registeredAt": "2026-11-04",
  "startUtc": "2026-11-05T00:00:00Z",
- "updatedAt": "2026-12-06T18:01:19.065Z",
+ "updatedAt": "2026-12-07T00:25:16.802Z",
  "symbol": "ETHUSDT",
  "exchange": "bitget",
  "revisions": [],
  "status": "ok",
  "statusNote": null,
  "now": {
-  "barUtc": "2026-12-06T17:00:00Z",
-  "close": 1439.77,
+  "barUtc": "2026-12-06T23:00:00Z",
+  "close": 1431.36,
   "sma25": 1715.0523999999998,
-  "deviation": -0.16051,
+  "deviation": -0.16541,
   "q10": -0.15486,
   "oversoldRecent": true
  },
- "dataThroughUtc": "2026-12-06T18:00:00Z",
+ "dataThroughUtc": "2026-12-07T00:00:00Z",
  "candidates": [
   {
    "id": "A",
@@ -144,8 +144,8 @@
     "stop": 1339.92,
     "target": 1605.68,
     "qty": 0.052474,
-    "lastClose": 1439.77,
-    "unrealizedR": 0.052,
+    "lastClose": 1431.36,
+    "unrealizedR": -0.037,
     "expiresT": "2026-12-09T13:00:00Z"
    },
    "pending": null,
@@ -176,12 +176,12 @@
     "cappedTrades": 0,
     "skipped": {
      "wideStop": 0,
-     "busy": 43,
+     "busy": 44,
      "cooldown": 27,
      "noAtr": 0,
      "noBar": 0
     },
-    "signalsInWindow": 78,
+    "signalsInWindow": 79,
     "sufficient": false
    },
    "progress": "7/30",
@@ -194,10 +194,10 @@
     ],
     [
      "2026-12",
-     0.402
+     0.349
     ]
    ],
-   "equity": 996.3985
+   "equity": 995.8727
   },
   {
    "id": "B",
@@ -341,8 +341,8 @@
     "stop": 1339.92,
     "target": 1529.75,
     "qty": 0.052312,
-    "lastClose": 1439.77,
-    "unrealizedR": 0.052,
+    "lastClose": 1431.36,
+    "unrealizedR": -0.037,
     "expiresT": "2026-12-09T13:00:00Z"
    },
    "pending": null,
@@ -373,12 +373,12 @@
     "cappedTrades": 0,
     "skipped": {
      "wideStop": 0,
-     "busy": 37,
+     "busy": 38,
      "cooldown": 32,
      "noAtr": 0,
      "noBar": 0
     },
-    "signalsInWindow": 78,
+    "signalsInWindow": 79,
     "sufficient": false
    },
    "progress": "8/30",
@@ -391,10 +391,10 @@
     ],
     [
      "2026-12",
-     0.004
+     -0.048
     ]
    ],
-   "equity": 993.3138
+   "equity": 992.7897
   }
  ]
 }
