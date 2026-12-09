@@ -2,21 +2,21 @@
  "version": 1,
  "registeredAt": "2026-11-04",
  "startUtc": "2026-11-05T00:00:00Z",
- "updatedAt": "2026-12-09T05:56:45.544Z",
+ "updatedAt": "2026-12-09T21:25:46.307Z",
  "symbol": "ETHUSDT",
  "exchange": "bitget",
  "revisions": [],
  "status": "ok",
  "statusNote": null,
  "now": {
-  "barUtc": "2026-12-09T04:00:00Z",
-  "close": 1422,
+  "barUtc": "2026-12-09T20:00:00Z",
+  "close": 1502.76,
   "sma25": 1647.0223999999998,
-  "deviation": -0.13662,
+  "deviation": -0.08759,
   "q10": -0.15683,
   "oversoldRecent": false
  },
- "dataThroughUtc": "2026-12-09T05:00:00Z",
+ "dataThroughUtc": "2026-12-09T21:00:00Z",
  "candidates": [
   {
    "id": "A",
@@ -135,41 +135,47 @@
      "holdH": 8,
      "maePct": -9.819,
      "firstSeenAt": "2026-12-05T18:13:25.723Z"
+    },
+    {
+     "signalT": "2026-12-06T12:00:00Z",
+     "entryT": "2026-12-06T13:00:00Z",
+     "exitT": "2026-12-09T13:00:00Z",
+     "reason": "time",
+     "entry": 1434.84,
+     "stop": 1339.92,
+     "target": 1605.68,
+     "exit": 1471.31,
+     "qty": 0.052474,
+     "net": 1.8374,
+     "r": 0.3689,
+     "holdH": 72,
+     "maePct": -2.312,
+     "firstSeenAt": "2026-12-09T21:25:46.307Z"
     }
    ],
-   "open": {
-    "signalT": "2026-12-06T12:00:00Z",
-    "entryT": "2026-12-06T13:00:00Z",
-    "entry": 1434.84,
-    "stop": 1339.92,
-    "target": 1605.68,
-    "qty": 0.052474,
-    "lastClose": 1422,
-    "unrealizedR": -0.135,
-    "expiresT": "2026-12-09T13:00:00Z"
-   },
+   "open": null,
    "pending": null,
    "summary": {
-    "trades": 7,
-    "wins": 2,
-    "winRate": 28.57142857142857,
-    "pf": 0.8176004229828816,
-    "avgR": -0.10820248124158738,
-    "avgHoldH": 29.25,
+    "trades": 8,
+    "wins": 3,
+    "winRate": 37.5,
+    "pf": 0.9032966754794006,
+    "avgR": -0.04856114805573479,
+    "avgHoldH": 34.59375,
     "maxLossUsdt": -5.194493346298079,
     "maxLossR": -1.0388986692596158,
     "mddPct": 1.5610416108482355,
-    "totalReturnPct": -0.3910857943160373,
-    "finalEquity": 996.0891420568396,
+    "totalReturnPct": -0.2073431150533378,
+    "finalEquity": 997.9265688494667,
     "maxConsecLoss": 3,
-    "feesTotal": 0.8665614860202937,
-    "slipTotal": 0.3466244865011855,
+    "feesTotal": 0.9428104894037141,
+    "slipTotal": 0.3771241656215729,
     "fundingTotal": null,
     "exitReasons": {
      "target": 2,
      "stop": 4,
      "stop_gap": 0,
-     "time": 1,
+     "time": 2,
      "data_end": 0
     },
     "worstMaePct": -9.819313385886819,
@@ -184,7 +190,7 @@
     "signalsInWindow": 81,
     "sufficient": false
    },
-   "progress": "7/30",
+   "progress": "8/30",
    "verdict": null,
    "verdictLabel": null,
    "monthly": [
@@ -194,10 +200,10 @@
     ],
     [
      "2026-12",
-     0.294
+     0.556
     ]
    ],
-   "equity": 995.3202
+   "equity": 997.9266
   },
   {
    "id": "B",
@@ -332,41 +338,47 @@
      "holdH": 8,
      "maePct": -9.819,
      "firstSeenAt": "2026-12-05T18:13:25.723Z"
+    },
+    {
+     "signalT": "2026-12-06T12:00:00Z",
+     "entryT": "2026-12-06T13:00:00Z",
+     "exitT": "2026-12-09T13:00:00Z",
+     "reason": "time",
+     "entry": 1434.84,
+     "stop": 1339.92,
+     "target": 1529.75,
+     "exit": 1471.31,
+     "qty": 0.052312,
+     "net": 1.8317,
+     "r": 0.3689,
+     "holdH": 72,
+     "maePct": -2.312,
+     "firstSeenAt": "2026-12-09T21:25:46.307Z"
     }
    ],
-   "open": {
-    "signalT": "2026-12-06T12:00:00Z",
-    "entryT": "2026-12-06T13:00:00Z",
-    "entry": 1434.84,
-    "stop": 1339.92,
-    "target": 1529.75,
-    "qty": 0.052312,
-    "lastClose": 1422,
-    "unrealizedR": -0.135,
-    "expiresT": "2026-12-09T13:00:00Z"
-   },
+   "open": null,
    "pending": null,
    "summary": {
-    "trades": 8,
-    "wins": 3,
-    "winRate": 37.5,
-    "pf": 0.6736051940913775,
-    "avgR": -0.17325958504860156,
-    "avgHoldH": 21.71875,
+    "trades": 9,
+    "wins": 4,
+    "winRate": 44.44444444444444,
+    "pf": 0.7590811563812702,
+    "avgR": -0.1130164995715088,
+    "avgHoldH": 27.305555555555557,
     "maxLossUsdt": -5.194493346298079,
     "maxLossR": -1.0388986692596158,
     "mddPct": 1.5610416108482355,
-    "totalReturnPct": -0.6994596890638194,
-    "finalEquity": 993.0054031093619,
+    "totalReturnPct": -0.5162858489063948,
+    "finalEquity": 994.837141510936,
     "maxConsecLoss": 3,
-    "feesTotal": 0.9854707645998669,
-    "slipTotal": 0.3941880812423774,
+    "feesTotal": 1.0614837127834944,
+    "slipTotal": 0.4245933380420929,
     "fundingTotal": null,
     "exitReasons": {
      "target": 3,
      "stop": 4,
      "stop_gap": 0,
-     "time": 1,
+     "time": 2,
      "data_end": 0
     },
     "worstMaePct": -9.819313385886819,
@@ -381,7 +393,7 @@
     "signalsInWindow": 81,
     "sufficient": false
    },
-   "progress": "8/30",
+   "progress": "9/30",
    "verdict": null,
    "verdictLabel": null,
    "monthly": [
@@ -391,10 +403,10 @@
     ],
     [
      "2026-12",
-     -0.104
+     0.158
     ]
    ],
-   "equity": 992.2388
+   "equity": 994.8371
   }
  ]
 }
