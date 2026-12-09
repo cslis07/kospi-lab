@@ -2,21 +2,21 @@
  "version": 1,
  "registeredAt": "2026-11-04",
  "startUtc": "2026-11-05T00:00:00Z",
- "updatedAt": "2026-12-08T18:50:50.360Z",
+ "updatedAt": "2026-12-09T05:56:45.544Z",
  "symbol": "ETHUSDT",
  "exchange": "bitget",
  "revisions": [],
  "status": "ok",
  "statusNote": null,
  "now": {
-  "barUtc": "2026-12-08T17:00:00Z",
-  "close": 1426.17,
-  "sma25": 1667.0412,
-  "deviation": -0.14449,
+  "barUtc": "2026-12-09T04:00:00Z",
+  "close": 1422,
+  "sma25": 1647.0223999999998,
+  "deviation": -0.13662,
   "q10": -0.15683,
   "oversoldRecent": false
  },
- "dataThroughUtc": "2026-12-08T18:00:00Z",
+ "dataThroughUtc": "2026-12-09T05:00:00Z",
  "candidates": [
   {
    "id": "A",
@@ -144,8 +144,8 @@
     "stop": 1339.92,
     "target": 1605.68,
     "qty": 0.052474,
-    "lastClose": 1426.17,
-    "unrealizedR": -0.091,
+    "lastClose": 1422,
+    "unrealizedR": -0.135,
     "expiresT": "2026-12-09T13:00:00Z"
    },
    "pending": null,
@@ -194,10 +194,10 @@
     ],
     [
      "2026-12",
-     0.295
+     0.294
     ]
    ],
-   "equity": 995.3317
+   "equity": 995.3202
   },
   {
    "id": "B",
@@ -341,8 +341,8 @@
     "stop": 1339.92,
     "target": 1529.75,
     "qty": 0.052312,
-    "lastClose": 1426.17,
-    "unrealizedR": -0.091,
+    "lastClose": 1422,
+    "unrealizedR": -0.135,
     "expiresT": "2026-12-09T13:00:00Z"
    },
    "pending": null,
@@ -391,10 +391,10 @@
     ],
     [
      "2026-12",
-     -0.103
+     -0.104
     ]
    ],
-   "equity": 992.2503
+   "equity": 992.2388
   }
  ]
 }
