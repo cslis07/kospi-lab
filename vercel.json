@@ -1,5 +1,6 @@
 {
   "regions": ["icn1"],
+  "git": { "deploymentEnabled": { "feat/crypto-lab": false } },
   "crons": [
     { "path": "/api/econ/alert", "schedule": "0 22 * * 1-5" }
   ]
