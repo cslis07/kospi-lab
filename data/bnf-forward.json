@@ -2,21 +2,21 @@
  "version": 1,
  "registeredAt": "2026-11-04",
  "startUtc": "2026-11-05T00:00:00Z",
- "updatedAt": "2026-12-22T10:32:25.712Z",
+ "updatedAt": "2026-12-22T19:28:47.657Z",
  "symbol": "ETHUSDT",
  "exchange": "bitget",
  "revisions": [],
  "status": "ok",
  "statusNote": null,
  "now": {
-  "barUtc": "2026-12-22T09:00:00Z",
-  "close": 1466.24,
+  "barUtc": "2026-12-22T18:00:00Z",
+  "close": 1475.45,
   "sma25": 1503.8844000000004,
-  "deviation": -0.02503,
+  "deviation": -0.01891,
   "q10": -0.15683,
   "oversoldRecent": false
  },
- "dataThroughUtc": "2026-12-22T10:00:00Z",
+ "dataThroughUtc": "2026-12-22T19:00:00Z",
  "candidates": [
   {
    "id": "A",
